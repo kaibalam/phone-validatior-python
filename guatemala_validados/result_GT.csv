@@ -1,0 +1,10 @@
+original_number,normalized_number,country,type,is_valid,reason
+País,,GT,,False,empty after normalization
+México,,GT,,False,empty after normalization
+Colombia,,GT,,False,empty after normalization
+Ecuador,,GT,,False,empty after normalization
+Panamá,,GT,,False,empty after normalization
+Guatemala,,GT,,False,empty after normalization
+Honduras,,GT,,False,empty after normalization
+El Salvador,,GT,,False,empty after normalization
+República Dominicana,,GT,,False,empty after normalization
